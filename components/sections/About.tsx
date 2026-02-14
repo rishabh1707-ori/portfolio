@@ -92,13 +92,14 @@ export default function About() {
 
                             <div className="relative h-full w-full bg-card rounded-xl overflow-hidden transform translate-z-50">
                                 <div className="absolute inset-0 bg-gradient-to-b from-transparent to-black/80 z-20" />
-                                {/* Placeholder for Profile Image */}
-                                <div className="absolute inset-0 flex flex-col items-center justify-center bg-zinc-900 text-zinc-500 z-10">
-                                    <div className="w-20 h-20 rounded-full bg-white/5 flex items-center justify-center mb-4">
-                                        <span className="text-2xl">😎</span>
-                                    </div>
-                                    <span className="text-lg font-medium">Add Portrait</span>
-                                </div>
+
+                                <Image
+                                    src="/images/me.jpeg"
+                                    alt="Rishabh"
+                                    fill
+                                    className="object-cover z-10"
+                                    priority
+                                />
 
                                 {/* Floating Info Card using translate-z for depth */}
                                 <motion.div
