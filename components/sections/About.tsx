@@ -108,10 +108,10 @@ export default function About() {
                                 >
                                     <div className="flex items-center gap-3">
                                         <div className="w-10 h-10 rounded-full bg-green-500/20 flex items-center justify-center text-green-400 font-bold text-xs">
-                                            5+
+                                            1
                                         </div>
                                         <div>
-                                            <p className="text-xs text-white/50 uppercase tracking-wider">Years Experience</p>
+                                            <p className="text-xs text-white/50 uppercase tracking-wider">Year Experience</p>
                                             <p className="text-sm font-bold text-white">Full Stack Dev</p>
                                         </div>
                                     </div>
